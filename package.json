@@ -16,7 +16,7 @@
     "mongoose": "^8.19.4",
     "next": "16.0.3",
     "ogl": "^1.0.11",
-    "posthog-js": "^1.293.0",
+    "posthog-js": "^1.310.1",
     "posthog-node": "^5.11.2",
     "react": "19.2.0",
     "react-dom": "19.2.0",
